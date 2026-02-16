@@ -1,0 +1,50 @@
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  padding: 24px;
+  background-color: var(--badge);
+  gap: 8px;
+}
+
+.backButton {
+  position: absolute;
+  left: 24px;
+  cursor: pointer;
+  width: 38px;
+  height: 38px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.2s ease;
+  border-radius: 50%;
+  border: none;
+  background-color: transparent;
+
+  &:hover {
+    background-color: var(--background);
+  }
+
+  &:active {
+    background-color: var(--badge);
+  }
+
+  @media (max-width: 400px) {
+    cursor: auto;
+  }
+}
+
+.logo {
+  font-size: 20px;
+}
+
+.content {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  gap: 24px;
+  width: 100%;
+  padding: 24px;
+}

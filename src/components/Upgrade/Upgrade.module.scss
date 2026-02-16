@@ -1,0 +1,58 @@
+.section {
+  display: flex;
+  width: 100%;
+  background-color: var(--badge);
+  flex-direction: column;
+  gap: 8px;
+  padding: 24px;
+  border-radius: 12px;
+  position: relative;
+}
+
+.title {
+  font-size: 14px;
+  color: var(--primary);
+}
+
+.line {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.text {
+  font-size: 12px;
+  color: var(--text-light);
+}
+
+.helpContent {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  border: 1px solid var(--text-light);
+  padding: 8px;
+  border-radius: 8px;
+}
+
+.helpText {
+  font-size: 12px;
+  color: var(--text-light);
+  font-family: Inter;
+  font-weight: 400;
+}
+
+.reductionContainer {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  padding: 8px;
+  border-radius: 8px;
+  position: absolute;
+  font-size: 12px;
+  color: var(--text-dark);
+  font-family: Inter;
+  font-weight: 600;
+  background-color: var(--primary);
+  right: 24px;
+  top: 24px;
+}

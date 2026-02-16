@@ -1,0 +1,470 @@
+{
+    "1000097": {
+        "name": "Defesa Artesanal",
+        "type": "building"
+    },
+    "1000008": {
+        "name": "Canhão",
+        "type": "building"
+    },
+    "1000009": {
+        "name": "Torre de Arqueiras",
+        "type": "building"
+    },
+    "1000013": {
+        "name": "Morteiro",
+        "type": "building"
+    },
+    "1000012": {
+        "name": "Defesa Aérea",
+        "type": "building"
+    },
+    "1000011": {
+        "name": "Torre do Mago",
+        "type": "building"
+    },
+    "1000028": {
+        "name": "Soprador de Ar",
+        "type": "building"
+    },
+    "1000019": {
+        "name": "Tesla Oculta",
+        "type": "building"
+    },
+    "1000032": {
+        "name": "Torre de Bombas",
+        "type": "building"
+    },
+    "1000021": {
+        "name": "Besta",
+        "type": "building"
+    },
+    "1000027": {
+        "name": "Torre Inferno",
+        "type": "building"
+    },
+    "1000031": {
+        "name": "Artilharia Águia",
+        "type": "building"
+    },
+    "1000067": {
+        "name": "Dispersor",
+        "type": "building"
+    },
+    "1000015": {
+        "name": "Cabana do Construtor",
+        "type": "building"
+    },
+    "1000072": {
+        "name": "Torre de Feitiços",
+        "type": "building"
+    },
+    "1000077": {
+        "name": "Monólito",
+        "type": "building"
+    },
+    "1000089": {
+        "name": "Cuspidor de Fogo",
+        "type": "building"
+    },
+    "1000010": {
+        "name": "Muro",
+        "type": "building"
+    },
+    "1000084": {
+        "name": "Torre de Arqueiras Múltipla",
+        "type": "building"
+    },
+    "1000085": {
+        "name": "Canhão Ricochete",
+        "type": "building"
+    },
+    "1000079": {
+        "name": "Torre Multimodo",
+        "type": "building"
+    },
+    "1000004": {
+        "name": "Mina de Ouro",
+        "type": "building"
+    },
+    "1000002": {
+        "name": "Coletor de Elixir",
+        "type": "building"
+    },
+    "1000005": {
+        "name": "Armazém de Ouro",
+        "type": "building"
+    },
+    "1000003": {
+        "name": "Armazém de Elixir",
+        "type": "building"
+    },
+    "1000023": {
+        "name": "Extrator de Elixir Negro",
+        "type": "building"
+    },
+    "1000024": {
+        "name": "Armazém de Elixir Negro",
+        "type": "building"
+    },
+    "1000014": {
+        "name": "Castelo do Clã",
+        "type": "building"
+    },
+    "1000000": {
+        "name": "Acampamento do Exército",
+        "type": "building"
+    },
+    "1000006": {
+        "name": "Quartel",
+        "type": "building"
+    },
+    "1000026": {
+        "name": "Quartel Negro",
+        "type": "building"
+    },
+    "1000007": {
+        "name": "Laboratório",
+        "type": "building"
+    },
+    "1000020": {
+        "name": "Fábrica de Feitiços",
+        "type": "building"
+    },
+    "1000071": {
+        "name": "Salão dos Heróis",
+        "type": "building"
+    },
+    "1000029": {
+        "name": "Fábrica de Feitiços Negros",
+        "type": "building"
+    },
+    "1000070": {
+        "name": "Ferreiro",
+        "type": "building"
+    },
+    "1000059": {
+        "name": "Oficina",
+        "type": "building"
+    },
+    "1000068": {
+        "name": "Casa dos Pets",
+        "type": "building"
+    },
+    "1000001": {
+        "name": "Centro da Vila",
+        "type": "building"
+    },
+    "26000000": {
+        "name": "Feitiço de Relâmpago",
+        "type": "spell"
+    },
+    "26000001": {
+        "name": "Feitiço de Cura",
+        "type": "spell"
+    },
+    "26000002": {
+        "name": "Feitiço de Fúria",
+        "type": "spell"
+    },
+    "26000003": {
+        "name": "Feitiço de Salto",
+        "type": "spell"
+    },
+    "26000005": {
+        "name": "Feitiço de Congelamento",
+        "type": "spell"
+    },
+    "26000009": {
+        "name": "Feitiço de Veneno",
+        "type": "spell"
+    },
+    "26000010": {
+        "name": "Feitiço de Terremoto",
+        "type": "spell"
+    },
+    "26000011": {
+        "name": "Feitiço de Aceleração",
+        "type": "spell"
+    },
+    "26000016": {
+        "name": "Feitiço de Clonagem",
+        "type": "spell"
+    },
+    "26000017": {
+        "name": "Feitiço de Esqueletos",
+        "type": "spell"
+    },
+    "26000028": {
+        "name": "Feitiço de Morcegos",
+        "type": "spell"
+    },
+    "26000035": {
+        "name": "Feitiço de Invisibilidade",
+        "type": "spell"
+    },
+    "26000053": {
+        "name": "Feitiço de Retorno",
+        "type": "spell"
+    },
+    "26000070": {
+        "name": "Feitiço de Crescimento",
+        "type": "spell"
+    },
+    "26000098": {
+        "name": "Feitiço de Reviver",
+        "type": "spell"
+    },
+    "26000109": {
+        "name": "Feitiço de Bloco de Gelo",
+        "type": "spell"
+    },
+    "4000000": {
+        "name": "Bárbaro",
+        "type": "troop"
+    },
+    "4000001": {
+        "name": "Arqueira",
+        "type": "troop"
+    },
+    "4000002": {
+        "name": "Goblin",
+        "type": "troop"
+    },
+    "4000003": {
+        "name": "Gigante",
+        "type": "troop"
+    },
+    "4000004": {
+        "name": "Quebra-Muros",
+        "type": "troop"
+    },
+    "4000005": {
+        "name": "Balão",
+        "type": "troop"
+    },
+    "4000006": {
+        "name": "Mago",
+        "type": "troop"
+    },
+    "4000007": {
+        "name": "Curadora",
+        "type": "troop"
+    },
+    "4000008": {
+        "name": "Dragão",
+        "type": "troop"
+    },
+    "4000009": {
+        "name": "P.E.K.K.A",
+        "type": "troop"
+    },
+    "4000010": {
+        "name": "Servo",
+        "type": "troop"
+    },
+    "4000011": {
+        "name": "Corredor",
+        "type": "troop"
+    },
+    "4000012": {
+        "name": "Valquíria",
+        "type": "troop"
+    },
+    "4000013": {
+        "name": "Golem",
+        "type": "troop"
+    },
+    "4000015": {
+        "name": "Bruxa",
+        "type": "troop"
+    },
+    "4000017": {
+        "name": "Cão de Lava",
+        "type": "troop"
+    },
+    "4000022": {
+        "name": "Lançador",
+        "type": "troop"
+    },
+    "4000023": {
+        "name": "Bebê Dragão",
+        "type": "troop"
+    },
+    "4000024": {
+        "name": "Mineiro",
+        "type": "troop"
+    },
+    "4000053": {
+        "name": "Yeti",
+        "type": "troop"
+    },
+    "4000058": {
+        "name": "Golem de Gelo",
+        "type": "troop"
+    },
+    "4000059": {
+        "name": "Dragão Elétrico",
+        "type": "troop"
+    },
+    "4000065": {
+        "name": "Cavaleiro Dragão",
+        "type": "troop"
+    },
+    "4000082": {
+        "name": "Caçadora de Heróis",
+        "type": "troop"
+    },
+    "4000095": {
+        "name": "Titã Elétrico",
+        "type": "troop"
+    },
+    "4000097": {
+        "name": "Aprendiz do Guardião",
+        "type": "troop"
+    },
+    "4000110": {
+        "name": "Cavaleiro das Raízes",
+        "type": "troop"
+    },
+    "4000123": {
+        "name": "Druida",
+        "type": "troop"
+    },
+    "4000132": {
+        "name": "Arremessador",
+        "type": "troop"
+    },
+    "4000150": {
+        "name": "Forno",
+        "type": "troop"
+    },
+    "12000000": {
+        "name": "Bomba",
+        "type": "trap"
+    },
+    "12000001": {
+        "name": "Armadilha de Mola",
+        "type": "trap"
+    },
+    "12000002": {
+        "name": "Bomba Gigante",
+        "type": "trap"
+    },
+    "12000005": {
+        "name": "Bomba Aérea",
+        "type": "trap"
+    },
+    "12000006": {
+        "name": "Mina Aérea Buscadora",
+        "type": "trap"
+    },
+    "12000008": {
+        "name": "Armadilha de Esqueletos",
+        "type": "trap"
+    },
+    "12000016": {
+        "name": "Armadilha de Tornado",
+        "type": "trap"
+    },
+    "12000020": {
+        "name": "Giga Bomba",
+        "type": "trap"
+    },
+    "28000000": {
+        "name": "Rei Bárbaro",
+        "type": "hero"
+    },
+    "28000001": {
+        "name": "Rainha Arqueira",
+        "type": "hero"
+    },
+    "28000006": {
+        "name": "Príncipe Servo",
+        "type": "hero"
+    },
+    "28000002": {
+        "name": "Grande Guardião",
+        "type": "hero"
+    },
+    "28000004": {
+        "name": "Campeã Real",
+        "type": "hero"
+    },
+    "4000051": {
+        "name": "Demolidor de Muros",
+        "type": "siege"
+    },
+    "4000052": {
+        "name": "Dirigível de Batalha",
+        "type": "siege"
+    },
+    "4000062": {
+        "name": "Esmagador de Pedras",
+        "type": "siege"
+    },
+    "4000075": {
+        "name": "Quartel de Cerco",
+        "type": "siege"
+    },
+    "4000087": {
+        "name": "Lançador de Troncos",
+        "type": "siege"
+    },
+    "4000091": {
+        "name": "Atirador de Chamas",
+        "type": "siege"
+    },
+    "4000092": {
+        "name": "Broca de Batalha",
+        "type": "siege"
+    },
+    "4000135": {
+        "name": "Lançador de Tropas",
+        "type": "siege"
+    },
+    "73000000": {
+        "name": "L.A.S.S.I",
+        "type": "pet"
+    },
+    "73000001": {
+        "name": "Coruja Elétrica",
+        "type": "pet"
+    },
+    "73000002": {
+        "name": "Iaqui Poderoso",
+        "type": "pet"
+    },
+    "73000003": {
+        "name": "Unicórnio",
+        "type": "pet"
+    },
+    "73000004": {
+        "name": "Fênix",
+        "type": "pet"
+    },
+    "73000007": {
+        "name": "Lagarto Venenoso",
+        "type": "pet"
+    },
+    "73000008": {
+        "name": "Diggy",
+        "type": "pet"
+    },
+    "73000009": {
+        "name": "Frosty",
+        "type": "pet"
+    },
+    "73000010": {
+        "name": "Raposa Espiritual",
+        "type": "pet"
+    },
+    "73000011": {
+        "name": "Geleia Furiosa",
+        "type": "pet"
+    },
+    "73000016": {
+        "name": "Espirrador",
+        "type": "pet"
+    }
+}

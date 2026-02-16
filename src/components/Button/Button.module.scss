@@ -1,0 +1,35 @@
+.button {
+  display: flex;
+  background-color: var(--primary);
+  font-weight: 600;
+  width: 100%;
+  align-items: center;
+  justify-content: center;
+  padding: 12px;
+  font-size: 16px;
+  border-radius: 8px;
+  border: solid 1px var(--background);
+  cursor: pointer;
+  transition: filter 0.2s ease;
+
+  &:active {
+    filter: brightness(0.9);
+  }
+
+  &:disabled {
+    cursor: not-allowed;
+    filter: grayscale(100%);
+  }
+
+  &[data-theme="danger"] {
+    color: var(--danger);
+    background-color: transparent;
+    border: solid 1px var(--danger);
+  }
+}
+
+@media (max-width: 400px) {
+  .button {
+    cursor: auto;
+  }
+}
